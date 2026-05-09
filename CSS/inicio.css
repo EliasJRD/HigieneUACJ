@@ -1,0 +1,39 @@
+.cuerpo p {
+    padding: 10px 0;
+    line-height: 1.6;
+}
+.indice {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* Permite que los botones bajen si no caben */
+    gap: 20px;
+    margin: clamp(30px, 5vw, 60px) 0;
+}
+.indice a {
+    /* Base flexible que escala según el ancho de pantalla (mínimo 120px) */
+    flex: 1 1 clamp(120px, 20vw, 210px);
+    max-width: 210px;
+    /* Altura que escala proporcionalmente en lugar de ser siempre 70px */
+    min-height: clamp(35px, 8vw, 60px);
+    padding: clamp(5px, 1.5vw, 10px);
+    border-top: solid 2px #D1C4E9;
+    border-bottom: solid 2px #D1C4E9;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: .2s;
+}
+.indice a:hover {
+    background-color: #D1C4E9;
+    color: #FAFAFA;
+    scale: 1.05;
+}
+.indice a:hover h3 {
+    color: #FAFAFA;
+}
+.indice h3 {
+    font-size: clamp(0.7rem, 1.5vw, 1.1rem);
+    letter-spacing: normal;
+    text-align: center;
+}

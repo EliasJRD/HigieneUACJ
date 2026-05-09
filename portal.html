@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Higiene UACJ</title>
+    <link rel="stylesheet" href="./CSS/general.css">
+    <link rel="stylesheet" href="./CSS/portal.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=open_in_new_down" />
+</head>
+
+<body>
+    <header>
+        <a href="./index.html" class="header-nav">Inicio</a>
+        <a href="./index.html" class="header-logo">
+            <img src="./IMG/logo.png" alt="Higiene UACJ">
+            <p>Higiene UACJ</p>
+        </a>
+        <a href="./portal.html" class="header-nav">Portal</a>
+    </header>
+    <div class="banner">
+        <div class="titulo">
+            <h1>Portal</h1>
+        </div>
+    </div>
+    <div class="cuerpo">
+        <nav>
+            <div id="todo" class="filtro activo">
+                <h3>Todo</h3>
+            </div>
+            <div id="talleres" class="filtro">
+                <h3>Talleres</h3>
+            </div>
+            <div id="terapias" class="filtro">
+                <h3>Terapias</h3>
+            </div>
+            <div id="apoyos" class="filtro">
+                <h3>Subsidios</h3>
+            </div>
+            <div id="uacj" class="filtro">
+                <h3>UACJ</h3>
+            </div>
+        </nav>
+
+        <div class="cuadricula">
+            <div class="card oculto" data-categoria="talleres">
+                <img src="./IMG/centros_comunitarios.jpg" alt="Centros Comunitarios de Juárez">
+                <h3>Centros Comunitarios de Juárez</h3>
+                <p>Oficios y cuidado personal.</p>
+                <p><b>Costo:</b> Gratis o ~$50 MXN</p>
+                <p><b>Sede:</b> Múltiples zonas</p>
+                <a href="https://sdhybc.chihuahua.gob.mx/portal/otros/sdhybc_juarez/2024_HORARIO_TALLERES_POR_CENTROS_COMUNITARIOS_MARZO_2024.pdf" target="_blank">
+                    <h3>Conocer</h3>
+                    <span class="material-symbols-outlined">
+                        open_in_new_down
+                    </span>
+                </a>
+            </div>
+
+            <div class="card oculto" data-categoria="talleres terapias">
+                <img src="./IMG/icatech.jpg" alt="ICATECH">
+                <h3>ICATECH</h3>
+                <p>Cursos de barbería, rostro y cuidado físico.</p>
+                <p><b>Costo:</b> $300 - $500 MXN</p>
+                <p><b>Sede:</b> Juárez Sur y Centro</p>
+                <a href="https://www.icatech.edu.mx/cursos/?swoof=1&q=%2Fcursos%2F" target="_blank">
+                    <h3>Conocer</h3>
+                    <span class="material-symbols-outlined">
+                        open_in_new_down
+                    </span>
+                </a>
+            </div>
+
+            <div class="card oculto" data-categoria="talleres">
+                <img src="./IMG/sleep_center.jpg" alt="Sleep Center">
+                <h3>Sleep Center</h3>
+                <p>Clínica para higiene y hábitos del sueño.</p>
+                <p><b>Costo:</b> Desde $600 MXN</p>
+                <p><b>Sede:</b> Monumental</p>
+                <a href="https://sleepcenter.com.mx" target="_blank">
+                    <h3>Conocer</h3>
+                    <span class="material-symbols-outlined">
+                        open_in_new_down
+                    </span>
+                </a>
+            </div>
+
+            <div class="card oculto" data-categoria="talleres">
+                <img src="./IMG/capacitate_empleo.jpg" alt="Capacítate para el Empleo (Slim)">
+                <h3>Capacítate para el Empleo (Slim)</h3>
+                <p>Higiene física, mental y protocolos de sanidad.</p>
+                <p><b>Costo:</b> Gratis</p>
+                <p><b>Sede:</b> En línea</p>
+                <a href="https://capacitateparaelempleo.org" target="_blank">
+                    <h3>Conocer</h3>
+                    <span class="material-symbols-outlined">
+                        open_in_new_down
+                    </span>
+                </a>
+            </div>
+
+            <div class="card oculto" data-categoria="terapias talleres">
+                <img src="./IMG/cap_dif.jpg" alt="CAP del DIF Municipal">
+                <h3>CAP del DIF Municipal</h3>
+                <p>Psicología clínica comunitaria.</p>
+                <p><b>Costo:</b> Estudio socioeconómico (hasta gratis)</p>
+                <p><b>Sede:</b> Múltiples sedes</p>
+                <a href="https://juarezdif.gob.mx/_assets/programas/cpiff/" target="_blank">
+                    <h3>Conocer</h3>
+                    <span class="material-symbols-outlined">
+                        open_in_new_down
+                    </span>
+                </a>
+            </div>
+
+            <div class="card oculto" data-categoria="terapias">
+                <img src="./IMG/mens_sana.jpg" alt="Mens Sana Clinic">
+                <h3>Mens Sana Clinic</h3>
+                <p>Atención psicológica y psiquiátrica especializada.</p>
+                <p><b>Costo:</b> Desde $700 MXN</p>
+                <p><b>Sede:</b> Partido Iglesias (Presencial/Online)</p>
+                <a href="https://www.doctoralia.com.mx/clinicas/mens-sana-clinic" target="_blank">
+                    <h3>Conocer</h3>
+                    <span class="material-symbols-outlined">
+                        open_in_new_down
+                    </span>
+                </a>
+            </div>
+
+            <div class="card oculto" data-categoria="terapias">
+                <img src="./IMG/ficosec.jpg" alt="Línea en Crisis FICOSEC (2232)">
+                <h3>Línea en Crisis FICOSEC (2232)</h3>
+                <p>Primeros auxilios psicológicos y contención.</p>
+                <p><b>Costo:</b> Gratis</p>
+                <p><b>Sede:</b> Vía telefónica</p>
+                <a href="https://ficosec.org/linea-ciudadana-2232/" target="_blank">
+                    <h3>Conocer</h3>
+                    <span class="material-symbols-outlined">
+                        open_in_new_down
+                    </span>
+                </a>
+            </div>
+
+            <div class="card oculto" data-categoria="terapias">
+                <img src="./IMG/ciap.jpg" alt="Centro Integral de Atención Psicológica (CIAP)">
+                <h3>Centro Integral de Atención Psicológica (CIAP)</h3>
+                <p>Ansiedad y terapia breve.</p>
+                <p><b>Costo:</b> Desde $700 MXN</p>
+                <p><b>Sede:</b>  Campestre-Lomas (Presencial/Online)</p>
+                <a href="https://www.doctoralia.com.mx/clinicas/ciap-centro-integral-de-atencion-psicologica" target="_blank">
+                    <h3>Conocer</h3>
+                    <span class="material-symbols-outlined">
+                        open_in_new_down
+                    </span>
+                </a>
+            </div>
+
+            <div class="card oculto" data-categoria="apoyos">
+                <img src="./IMG/jovenes_beca.jpg" alt="Jóvenes Escribiendo el Futuro">
+                <h3>Jóvenes Escribiendo el Futuro</h3>
+                <p>Apoyo federal de manutención universitaria.</p>
+                <p><b>Monto:</b> $2,800 MXN mensuales</p>
+                <p><b>Trámite:</b>  En línea</p>
+                <a href="https://programasparaelbienestar.gob.mx/beca-bienestar-benito-juarez-educacion-superior/" target="_blank">
+                    <h3>Conocer</h3>
+                    <span class="material-symbols-outlined">
+                        open_in_new_down
+                    </span>
+                </a>
+            </div>
+
+            <div class="card oculto" data-categoria="apoyos">
+                <img src="./IMG/ICHIJUV.jpg" alt="ICHIJUV">
+                <h3>ICHIJUV</h3>
+                <p>Convocatorias para transporte y jóvenes emprendedores.</p>
+                <p><b>Monto:</b> Variable</p>
+                <p><b>Trámite:</b> Parque Central / Online</p>
+                <a href="https://ichijuv.gob.mx/impulsando-juventudes/" target="_blank">
+                    <h3>Conocer</h3>
+                    <span class="material-symbols-outlined">
+                        open_in_new_down
+                    </span>
+                </a>
+            </div>
+
+            <div class="card oculto" data-categoria="apoyos talleres">
+                <img src="./IMG/santander_beca.jpg" alt="Becas Santander">
+                <h3>Becas Santander</h3>
+                <p>Ayuda de manutención (no requiere ser cliente).</p>
+                <p><b>Monto:</b> ~$9,000 MXN (Pago único)</p>
+                <p><b>Trámite:</b> En línea</p>
+                <a href="https://app.santanderopenacademy.com/es/program/search?category=FINANCIAL_ASSISTANCE&countries=MX" target="_blank">
+                    <h3>Conocer</h3>
+                    <span class="material-symbols-outlined">
+                        open_in_new_down
+                    </span>
+                </a>
+            </div>
+
+            <div class="card oculto" data-categoria="apoyos">
+                <img src="./IMG/telmex_telcel.jpg" alt="Beca Fundación Telmex Telcel">
+                <h3>Beca Fundación Telmex Telcel</h3>
+                <p>Apoyo para estudiantes con buen desempeño académico.</p>
+                <p><b>Monto:</b> ~$1,500 MXN mensuales + equipo de cómputo</p>
+                <p><b>Trámite:</b> En línea</p>
+                <a href="https://www.fundaciontelmextelcel.org/becas" target="_blank">
+                    <h3>Conocer</h3>
+                    <span class="material-symbols-outlined">
+                        open_in_new_down
+                    </span>
+                </a>
+            </div>
+
+            <div class="card oculto" data-categoria="uacj terapia">
+                <img src="./IMG/cbu.jpg" alt="Centro de Bienestar Universitario (CBU)">
+                <h3>Centro de Bienestar Universitario (CBU)</h3>
+                <p>Terapia psicológica y grupos de apoyo.</p>
+                <p><b>Costo:</b> Gratis</p>
+                <p><b>Sede:</b> Todos los Institutos</p>
+                <a href="https://www.uacj.mx/servicios/bienestaruniversitario.html" target="_blank">
+                    <h3>Conocer</h3>
+                    <span class="material-symbols-outlined">
+                        open_in_new_down
+                    </span>
+                </a>
+            </div>
+
+            <div class="card oculto" data-categoria="uacj apoyos">
+                <img src="./IMG/socioeconomica_uacj.jpg" alt="Beca Socioeconómica">
+                <h3>Beca Socioeconómica</h3>
+                <p>Descuento directo en la papeleta de inscripción.</p>
+                <p><b>Apoyo:</b> 50% al 100% de la colegiatura</p>
+                <p><b>Trámite:</b> En línea (Conecta UACJ)</p>
+                <a href="https://www.uacj.mx/VidaUniversitaria/Becas.html" target="_blank">
+                    <h3>Conocer</h3>
+                    <span class="material-symbols-outlined">
+                        open_in_new_down
+                    </span>
+                </a>
+            </div>
+
+            <div class="card oculto" data-categoria="uacj apoyos">
+                <img src="./IMG/beca_alimenticia.jpg" alt="Beca Alimenticia">
+                <h3>Beca Alimenticia</h3>
+                <p>Comida gratuita durante la jornada escolar.</p>
+                <p><b>Apoyo:</b> 1 comida al día</p>
+                <p><b>Sede:</b> Cafeterías UACJ</p>
+                <a href="https://www.uacj.mx/VidaUniversitaria/Becas.html" target="_blank">
+                    <h3>Conocer</h3>
+                    <span class="material-symbols-outlined">
+                        open_in_new_down
+                    </span>
+                </a>
+            </div>
+
+            <div class="card oculto" data-categoria="uacj talleres">
+                <img src="./IMG/desarrollo_integral.jpg" alt="Cursos de Desarrollo Integral">
+                <h3>Cursos de Desarrollo Integral</h3>
+                <p>Talleres formativos, sociales y de prevención.</p>
+                <p><b>Costo:</b> Gratis</p>
+                <p><b>Sede:</b> Salas de Servicios Estudiantiles</p>
+                <a href="https://www.uacj.mx/DGESE/ServiciosEstudiantiles/index.html#tab-4" target="_blank">
+                    <h3>Conocer</h3>
+                    <span class="material-symbols-outlined">
+                        open_in_new_down
+                    </span>
+                </a>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div id="footer-interno">
+            <a href="./index.html" class="header-logo footer">
+                <img src="./IMG/logo-footer.png" alt="Higiene UACJ">
+                <p class="logo-footer-p">Higiene UACJ</p>
+            </a>
+            <div class="paginas">
+                <a href="./index.html">
+                    <h3>Inicio</h3>
+                </a>
+                <a href="./portal.html">
+                    <h3>Portal</h3>
+                </a>
+            </div>
+            <div class="redes">
+                <h3>Redes sociales</h3>
+                <div class="redes-icons">
+                    <a href="https://www.facebook.com/somosuacj/" target="_blank"><img src="./IMG/facebook.png" alt="Facebook UACJ"></a>
+                    <a href="https://www.instagram.com/somosuacj?igsh=Zjg2djliaTkydWdr" target="_blank"><img src="./IMG/instagram.png" alt="Instagram UACJ"></a>
+                    <a href="https://www.youtube.com/user/UACJTV" target="_blank"><img src="./IMG/youtube.png" alt="Youtube UACJ"></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="./JS/script.js"></script>
+</body>
+
+</html>
